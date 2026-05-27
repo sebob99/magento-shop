@@ -1,0 +1,14 @@
+/generated/
+/pub/static/
+/pub/media/*
+!/pub/media/.gitkeep
+/var/
+/vendor/
+/app/etc/env.php
+/auth.json
+/.ddev/.gitignore
+/.ddev/db_snapshots/
+.idea/
+.vscode/
+*.DS_Store
+/dev/
